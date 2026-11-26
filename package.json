@@ -1,13 +1,11 @@
 {
-  "dependencies": {
-    "express": "^5.3.0"
-  },
   "name": "sesi-http",
   "version": "1.0.0",
   "description": "\"# SESI-HTTP\"",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
   },
   "repository": {
     "type": "git",
@@ -16,8 +14,12 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "type": "commonjs",
   "bugs": {
     "url": "https://github.com/ana-legal/SESI-HTTP/issues"
   },
-  "homepage": "https://github.com/ana-legal/SESI-HTTP#readme"
+  "homepage": "https://github.com/ana-legal/SESI-HTTP#readme",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
 }
